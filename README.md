@@ -1,56 +1,53 @@
-# 👋 Hi, I'm Sangita Bind  
+#  Hi, I'm Sangita Bind  
 
-🎓 CSE Student | 💻 MERN Stack Developer | 🚀 Tech Enthusiast  
-
----
-
-## 🌟 About Me  
-- 🎓 Computer Science Engineering Student  
-- 💡 Passionate about Web Development & Problem Solving  
-- 🔥 Skilled in MERN Stack & Programming Languages  
-- 📚 Currently learning Advanced Full Stack Development  
+🎓 CSE Student |  MERN Stack Developer |  Tech Enthusiast  
 
 ---
 
-## 🛠️ Tech Stack  
+##  About Me  
+-  Computer Science Engineering Student  
+-  Passionate about Web Development & Problem Solving  
+-  Skilled in MERN Stack & Programming Languages  
+-  Currently learning Advanced Full Stack Development  
 
-### 💻 Programming Languages  
+---
+
+##  Tech Stack  
+
+###  Programming Languages  
 ![C++](https://img.shields.io/badge/C++-blue?style=for-the-badge&logo=cplusplus)  
 ![Java](https://img.shields.io/badge/Java-orange?style=for-the-badge&logo=java)  
 ![Python](https://img.shields.io/badge/Python-yellow?style=for-the-badge&logo=python)  
 
-### 🌐 Web Development  
+###  Web Development  
 ![HTML](https://img.shields.io/badge/HTML-red?style=for-the-badge&logo=html5)  
 ![CSS](https://img.shields.io/badge/CSS-blue?style=for-the-badge&logo=css3)  
 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript)  
 
-### ⚡ MERN Stack  
+###  MERN Stack  
 ![MongoDB](https://img.shields.io/badge/MongoDB-green?style=for-the-badge&logo=mongodb)  
 ![Express](https://img.shields.io/badge/Express-black?style=for-the-badge&logo=express)  
 ![React](https://img.shields.io/badge/React-blue?style=for-the-badge&logo=react)  
 ![Node.js](https://img.shields.io/badge/Node.js-green?style=for-the-badge&logo=node.js)  
 
-### 🗄️ Database  
+###  Database  
 ![MySQL](https://img.shields.io/badge/MySQL-blue?style=for-the-badge&logo=mysql)  
 ![MongoDB](https://img.shields.io/badge/MongoDB-green?style=for-the-badge&logo=mongodb)  
 
-## 🔥 Streak Stats  
+##  Streak Stats  
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Sangita&theme=radical)  
 
 ---
 
-## 🎯 Projects  
-- 🚗 IoT Accident Detection System
+##  Projects  
+-  IoT Accident Detection System
 - currency change
 - calculator 
-- 🐍 Snake Game  
-- 🗳️ MERN Voting System  
+-  Snake Game  
+-  MERN Voting System  
 
 ---
-
-## 🌐 Connect with Me  
-
-## 🌐 Connect With Me
+##  Connect With Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sangitabind91-web)
 
@@ -59,9 +56,9 @@
 
 ---
 
-## 🎨 Fun GIF  
+##  Fun GIF  
 ![Coding Girl](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)
 
 ---
 
-⭐ *Thanks for visiting my profile!*
+ *Thanks for visiting my profile!*
